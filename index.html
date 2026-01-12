@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Float layout demo</title>
+
+<style>
+    body {
+        margin: 20px;
+        font-family: Arial, sans-serif;
+        }
+        .row {
+            border: 1px solid #999;
+            padding: 15px;
+            margin-bottom: 20px;
+            overflow: hidden;
+        }
+        .box {
+            width: 140px;
+            height: 50px;
+            background: #d6d6d6;
+            border: 1px solid #666;
+        }
+        .big {
+            width: 180px;
+            height: 110px;
+
+        }
+        .left { float: left; }
+        .right { float: right; } 
+
+        .ml10 { margin-left: 10px; }
+        .mr10 { margin-right: 10px; }
+        .mt10 { margin-top: 10px; }
+
+        .center-wrap {
+            float:left;
+            margin-left:50%;
+        }
+        .group {
+            float: left;
+            margin-left: -165px;
+        }
+        .col {
+            float: right;
+        }
+</style>
+</head>
+<body>
+    <!--один ліворуч, один праворуч-->
+    <div class="row">
+        <div class="box left"></div>
+        <div class="box right"></div>
+    </div>
+
+    <!--один ліворуч, кілька праворуч-->
+    <div class="row">
+        <div class="box left"></div>
+
+        <div class="box right"></div>
+        <div class="box right mr10"></div>
+        <div class="box right mr10"></div>
+    </div>
+
+    <!--два ліворуч, два праворуч-->
+    <div class="row">
+        <div class="box left"></div>
+        <div class="box left ml10"></div>
+
+        <div class="box right"></div>
+        <div class="box right mr10"></div>
+    </div>
+
+    <!--три праворуч, два під одним-->
+<div class="row">
+    <div class="col">
+    
+    <div class="box"></div>
+    <div class="box mt10"></div> 
+</div>
+<div class="box big right mr10"></div>
+</div>
+
+<!--три по центру, два один під одним-->
+<div class="row">
+    <div class="center-wrap">
+        <div class="group">
+
+            <div class="col">
+                <div class="box"></div>
+            <div class="box mt10"></div>
+            </div>
+
+        <div class="box big right mr10"></div> 
+        </div>        
+    </div>
+</div>
+
+    
+</body>
+</html>
